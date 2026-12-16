@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# raw factory material, not used by the app
+research
+.vercel
+.env*
+
+.vercel
